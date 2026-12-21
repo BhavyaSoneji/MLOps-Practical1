@@ -1,6 +1,6 @@
 data_path: data/heart.csv
 target_column: target
-test_size: 0.2
+test_size: 0.3
 random_state: 42
 model:
   max_iter: 1000
